@@ -1,6 +1,14 @@
 # ODOL
 This repository is for scripts used in the Orthotopic Patient-Derived Organoid Model Analysis
 
+### Usage ###
+
+- `ComBat_SVA.R` : R script for RNAseq batch correction.
+- `run_fgsea.R` : R script for GSEA.
+- `run.Deseq2.R` : R script for DEseq2.
+- `run_xenome.sh` : Bash script for xenome.
+
+
 ## LICENSE
 The scripts here are free for non-commercial use without warranty.
 
